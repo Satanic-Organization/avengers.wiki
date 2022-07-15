@@ -2,4 +2,4 @@
 
 Hola mundo
 
-[Para ver mi contacto](Contacto)
+Para ver mis contactos dale clic [aquí](Contacto)
